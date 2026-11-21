@@ -194,16 +194,6 @@ looplessness "actually cause the total execution time to be longer than it would
 be with a more straightforward algorithm." Looplessness buys a worst-case
 guarantee on the work _between_ two outputs, not overall speed.
 
-## Roadmap (all done 🎉)
-
-- [x] **§13–29 loopless $O(1)$/step** — the `loopless` package (focus pointers +
-  lazy fixups), with the SPIDERS `umaxscope`/`vmaxscope` bug fixed; matches `active`.
-- [x] **general `gen` coroutines (§5)** — the `gen` package, a goroutine version
-  unifying poke/bump/nudge via the `maxu`/`maxv`/`prev` tables; matches `active`
-  and reduces to poke/bump/nudge on the empty graph, chain, and fence.
-- [x] **TUI visualization** — the `tui` package: a dependency-free terminal
-  visualizer of the spider tree and active list, with step / autoplay.
-
 ## References
 
 - D. E. Knuth and F. Ruskey, _Efficient Coroutine Generation of Constrained Gray
