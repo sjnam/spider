@@ -78,16 +78,6 @@ spider/
 
 The whole module is **dependency-free** — standard library only.
 
-> **We found a real bug in Knuth's published SPIDERS program.** While building
-> `loopless`, the provided `spiders.c` turned out to emit _non-ideal_ labelings
-> (and on some inputs loop forever) when a chain is nested inside a near-set —
-> the minimal case is the 5-vertex spider `....++-.+`. The fault is in §16's
-> `umaxscope`/`vmaxscope` recursion. We corrected it (computing the insertion
-> point from the transition labeling τ_k), so `loopless` now matches the
-> brute-force-validated `active` on every spider, including 500 random ones. The
-> report, the unchanged master `spiders.w`, and a CWEB **change file** with the
-> fix live in [`bugreport/`](bugreport/).
-
 ## Quick start
 
 ```bash
